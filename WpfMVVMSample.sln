@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33502.453
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfMVVMSample", "WpfMVVMSample\WpfMVVMSample.csproj", "{93D766CA-5C7B-45A1-824D-48FC7DC8CCAA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93D766CA-5C7B-45A1-824D-48FC7DC8CCAA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93D766CA-5C7B-45A1-824D-48FC7DC8CCAA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93D766CA-5C7B-45A1-824D-48FC7DC8CCAA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93D766CA-5C7B-45A1-824D-48FC7DC8CCAA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66CBF994-A226-4866-92E1-3ED4ACE84A6A}
+	EndGlobalSection
+EndGlobal
