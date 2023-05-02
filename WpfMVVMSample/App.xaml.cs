@@ -1,6 +1,5 @@
 ﻿using System.Windows;
 using WpfMVVMSample.Views;
-using WpfMVVMSample.ViewModels;
 
 namespace WpfMVVMSample;
 
@@ -14,9 +13,7 @@ public partial class App : Application
     {
         base.OnStartup(e);
 
-        UserViewModel VM = new UserViewModel();
-        MainWindow window = new MainWindow();
-        window.DataContext = VM;
+        var window = new MainWindow();
         window.Show();
     }
 }

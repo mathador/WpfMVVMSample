@@ -11,6 +11,7 @@ class UserViewModel
 
     public UserViewModel()
     {
+        // TODO made it via database
         _UsersList = new List<User>
             {
                 new User{UserId = 1,FirstName="Raj",LastName="Beniwal",City="Delhi",State="DEL",Country="INDIA"},
