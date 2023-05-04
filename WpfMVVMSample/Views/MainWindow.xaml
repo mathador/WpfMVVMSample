@@ -176,5 +176,15 @@
             Margin="12,113,0,0"
             x:Name="label2_Copy2"
             VerticalAlignment="Top" />
+        <Button
+            Content="Load data"
+            Grid.Row="1"
+            Height="23"
+            HorizontalAlignment="Left"
+            Margin="310,118,0,0"
+            VerticalAlignment="Top"
+            Width="141"
+            Command="{Binding LoadDataCommand}"
+            CommandParameter="{Binding ElementName=UserGrid, Mode=OneWay}" />
     </Grid>
 </Window>
