@@ -10,6 +10,7 @@
         <ViewModel:UserViewModel />
     </Window.DataContext>
     <Grid
+        x:Name="grid"
         Margin="0,0,0,20">
         <Grid.RowDefinitions>
             <RowDefinition
@@ -23,7 +24,8 @@
             x:Name="UserGrid"
             Grid.Row="1"
             Margin="4,178,12,13"
-            ItemsSource="{Binding Users}">
+            ItemsSource="{Binding Users}"
+            SelectionMode="Single">
             <ListView.View>
                 <GridView
                     x:Name="grdTest">
@@ -112,7 +114,17 @@
             Name="btnUpdate"
             VerticalAlignment="Top"
             Width="141"
-            Command="{Binding Path=UpdateCommad}" />
+            Command="{Binding UpdateCommand}" />
+        <Button
+            Content="Clear"
+            Grid.Row="1"
+            Height="23"
+            HorizontalAlignment="Left"
+            Margin="310,80,0,0"
+            VerticalAlignment="Top"
+            Width="141"
+            Command="{Binding ClearCommand}"
+            CommandParameter="{Binding ElementName=grid, Mode=OneWay}" />
         <TextBox
             Grid.Row="1"
             Height="23"
