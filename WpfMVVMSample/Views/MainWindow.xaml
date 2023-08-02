@@ -7,7 +7,7 @@
     Height="485"
     Width="525">
     <Window.DataContext>
-        <ViewModel:UserViewModel />
+        <ViewModel:UsersViewModel />
     </Window.DataContext>
     <Grid
         x:Name="grid"
@@ -53,7 +53,7 @@
                 </GridView>
             </ListView.View>
         </ListView>
-        <Grid
+        <!--<Grid
             HorizontalAlignment="Left"
             Height="168"
             Margin="12,7,0,0"
@@ -175,6 +175,6 @@
                 Width="141"
                 Command="{Binding LoadDataCommand}"
                 CommandParameter="{Binding ElementName=UserGrid, Mode=OneWay}" />
-        </Grid>
+        </Grid>-->
     </Grid>
 </Window>

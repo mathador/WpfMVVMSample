@@ -1,4 +1,5 @@
 ﻿using System.Windows;
+using WpfMVVMSample.ViewModels;
 
 namespace WpfMVVMSample.Views;
 
@@ -10,5 +11,7 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+
+        new UsersViewModel().LoadDataCommand.Execute(UserGrid);
     }
 }

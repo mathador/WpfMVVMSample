@@ -1,66 +1,12 @@
-﻿namespace WpfMVVMSample.Models;
-
-public class User : ModelBase
+﻿namespace WpfMVVMSample.Models
 {
-    private int userId;
-    private string firstName = string.Empty;
-    private string lastName = string.Empty;
-    private string city = string.Empty;
-    private string state = string.Empty;
-    private string country = string.Empty;
-
-    public int UserId
+    public class User
     {
-        get => userId;
-        set
-        {
-            userId = value;
-            OnPropertyChanged();
-        }
-    }
-    public string FirstName
-    {
-        get => firstName;
-        set
-        {
-            firstName = value;
-            OnPropertyChanged();
-        }
-    }
-    public string LastName
-    {
-        get => lastName;
-        set
-        {
-            lastName = value;
-            OnPropertyChanged();
-        }
-    }
-    public string City
-    {
-        get => city;
-        set
-        {
-            city = value;
-            OnPropertyChanged();
-        }
-    }
-    public string State
-    {
-        get => state;
-        set
-        {
-            state = value;
-            OnPropertyChanged();
-        }
-    }
-    public string Country
-    {
-        get => country;
-        set
-        {
-            country = value;
-            OnPropertyChanged();
-        }
+        public int UserId { get; internal set; }
+        public string FirstName { get; internal set; }
+        public string LastName { get; internal set; }
+        public string City { get; internal set; }
+        public string State { get; internal set; }
+        public string Country { get; internal set; }
     }
 }
