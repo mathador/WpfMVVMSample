@@ -93,27 +93,10 @@
                 HorizontalAlignment="Left"
                 Margin="0,28,0,0"
                 VerticalAlignment="Top" />
-            <Button
-                Content="Update"
-                Height="23"
-                HorizontalAlignment="Left"
-                Margin="298,33,0,0"
-                VerticalAlignment="Top"
-                Width="141"
-                Command="{Binding UpdateCommand}" />
-            <Button
-                Content="Clear"
-                Height="23"
-                HorizontalAlignment="Left"
-                Margin="298,0,0,0"
-                VerticalAlignment="Center"
-                Width="141"
-                Command="{Binding ClearCommand}"
-                CommandParameter="{Binding ElementName=grid, Mode=OneWay}" />
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
-                Margin="68,136,0,0"
+                Margin="68,81,0,0"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.City, ElementName=UserGrid}" />
@@ -126,7 +109,7 @@
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
-                Margin="68,81,0,0"
+                Margin="68,136,0,0"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.Country, ElementName=UserGrid}" />
@@ -149,6 +132,23 @@
                 HorizontalAlignment="Left"
                 Margin="0,106,0,0"
                 VerticalAlignment="Top" />
+            <Button
+                Content="Update"
+                Height="23"
+                HorizontalAlignment="Left"
+                Margin="298,33,0,0"
+                VerticalAlignment="Top"
+                Width="141"
+                Command="{Binding UpdateCommand}" />
+            <Button
+                Content="Clear"
+                Height="23"
+                HorizontalAlignment="Left"
+                Margin="298,0,0,0"
+                VerticalAlignment="Center"
+                Width="141"
+                Command="{Binding ClearCommand}"
+                CommandParameter="{Binding ElementName=grid, Mode=OneWay}" />
             <Button
                 Content="Load data"
                 Height="23"
