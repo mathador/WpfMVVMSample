@@ -1,6 +1,6 @@
 ﻿namespace WpfMVVMSample.Models;
 
-public class User : ModelBase
+public sealed class User : ModelBase
 {
     private int userId;
     private string firstName = string.Empty;

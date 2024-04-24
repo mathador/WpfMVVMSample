@@ -5,7 +5,7 @@ using System.Windows.Media;
 
 namespace WpfMVVMSample.WPFHelpers;
 
-static class WPFTools
+static class WpfTools
 {
     public static IEnumerable<T> FindVisualChildren<T>(DependencyObject depObj) where T : DependencyObject
     {

@@ -4,7 +4,7 @@ using WpfMVVMSample.Models;
 
 namespace WpfMVVMSample.ViewModels;
 
-partial class UserViewModel
+sealed partial class UserViewModel
 {
     public IList<User> Users { get; set; } = default!;
 

@@ -3,7 +3,7 @@ using System.Windows.Input;
 
 namespace WpfMVVMSample.ViewModels;
 
-partial class UserViewModel
+sealed partial class UserViewModel
 {
     internal sealed class Updater : ICommand
     {

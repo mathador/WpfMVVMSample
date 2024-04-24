@@ -23,11 +23,11 @@ partial class UserViewModel
         {
             if (parameter is Grid grid)
             {
-                foreach (var textBox in WPFTools.FindVisualChildren<TextBox>(grid))
+                foreach (var textBox in WpfTools.FindVisualChildren<TextBox>(grid))
                 {
                     textBox.Clear();
                 }
-                var listView = WPFTools.FindVisualChildren<ListView>(grid).FirstOrDefault();
+                var listView = WpfTools.FindVisualChildren<ListView>(grid).FirstOrDefault();
                 listView?.UnselectAll();
             }
         }
