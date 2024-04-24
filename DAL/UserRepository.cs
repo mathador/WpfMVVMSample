@@ -1,16 +1,18 @@
 ﻿using Bogus;
+using DAL.Interfaces;
+using DAL.Interfaces.Models;
 using DAL.Models;
 using System.Globalization;
 
 namespace DAL;
 
-public sealed class UserRepository
+internal sealed class UserRepository : IUserRepository
 {
     private const int USERNUMBER = 100;
 
-    public IList<User> GetUsers()
+    public IList<IUser> GetUsers()
     {
-        List<User> users = new();
+        List<IUser> users = new();
         var faker = new Faker<User>(CultureInfo.CurrentCulture.TwoLetterISOLanguageName)
             .RuleFor(u => u.UserId, f => f.UniqueIndex)
             .RuleFor(u => u.FirstName, f => f.Name.FirstName())
@@ -19,7 +21,7 @@ public sealed class UserRepository
             .RuleFor(u => u.State, f => f.Address.State())
             .RuleFor(u => u.Country, f => f.Address.Country());
 
-        for (int i = 0; i < USERNUMBER; i++)
+        for (var i = 0; i < USERNUMBER; i++)
         {
             users.Add(faker.Generate());
         }

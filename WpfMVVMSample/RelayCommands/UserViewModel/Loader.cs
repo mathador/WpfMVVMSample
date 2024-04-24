@@ -1,17 +1,17 @@
-﻿using DAL;
+﻿using DAL.Interfaces;
 using System;
 using System.Windows.Controls;
 using System.Windows.Input;
 
 namespace WpfMVVMSample.ViewModels;
 
-internal sealed class Loader : ICommand
+public sealed class Loader : ICommand
 {
-    private readonly UserRepository _userRepository;
+    private readonly IUserRepository _userRepository;
 
-    public Loader()
+    public Loader(IUserRepository userRepository)
     {
-        _userRepository = new UserRepository();
+        _userRepository = userRepository;
     }
 
     #region ICommand Members  

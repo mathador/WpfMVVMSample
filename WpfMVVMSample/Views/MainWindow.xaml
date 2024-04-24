@@ -6,9 +6,6 @@
     Title="MainWindow"
     Height="485"
     Width="525">
-    <Window.DataContext>
-        <ViewModel:UserViewModel />
-    </Window.DataContext>
     <Grid
         x:Name="grid"
         Margin="0,0,0,20">
@@ -24,8 +21,7 @@
             ItemsSource="{Binding Users}"
             SelectionMode="Single">
             <ListView.View>
-                <GridView
-                    x:Name="grdTest">
+                <GridView>
                     <GridViewColumn
                         Header="UserId"
                         DisplayMemberBinding="{Binding UserId}"
@@ -64,7 +60,6 @@
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="68,0,0,0"
-                x:Name="txtUserId"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.UserId, ElementName=UserGrid}" />
@@ -72,7 +67,6 @@
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="68,28,0,0"
-                x:Name="txtFirstName"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.FirstName, ElementName=UserGrid}" />
@@ -80,35 +74,30 @@
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="68,55,0,0"
-                x:Name="txtLastName"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.LastName, ElementName=UserGrid}" />
             <Label
                 Content="UserId"
                 HorizontalAlignment="Left"
-                Margin="0,5,0,0"
-                x:Name="label1" />
+                Margin="0,5,0,0" />
             <Label
                 Content="Last Name"
                 Height="28"
                 HorizontalAlignment="Left"
                 Margin="0,53,0,0"
-                x:Name="label2"
                 VerticalAlignment="Top" />
             <Label
                 Content="First Name"
                 Height="28"
                 HorizontalAlignment="Left"
                 Margin="0,28,0,0"
-                x:Name="label3"
                 VerticalAlignment="Top" />
             <Button
                 Content="Update"
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="298,33,0,0"
-                x:Name="btnUpdate"
                 VerticalAlignment="Top"
                 Width="141"
                 Command="{Binding UpdateCommand}" />
@@ -125,7 +114,6 @@
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="68,136,0,0"
-                x:Name="txtCity"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.City, ElementName=UserGrid}" />
@@ -134,13 +122,11 @@
                 Height="28"
                 HorizontalAlignment="Left"
                 Margin="0,134,0,0"
-                x:Name="label2_Copy"
                 VerticalAlignment="Top" />
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="68,81,0,0"
-                x:Name="txtCountry"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.Country, ElementName=UserGrid}" />
@@ -149,13 +135,11 @@
                 Height="28"
                 HorizontalAlignment="Left"
                 Margin="0,79,0,0"
-                x:Name="label2_Copy1"
                 VerticalAlignment="Top" />
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
                 Margin="68,108,0,0"
-                x:Name="txtSTate"
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.State, ElementName=UserGrid}" />
@@ -164,7 +148,6 @@
                 Height="28"
                 HorizontalAlignment="Left"
                 Margin="0,106,0,0"
-                x:Name="label2_Copy2"
                 VerticalAlignment="Top" />
             <Button
                 Content="Load data"
@@ -174,7 +157,7 @@
                 VerticalAlignment="Top"
                 Width="141"
                 Command="{Binding LoadDataCommand}"
-                CommandParameter="{Binding ElementName=UserGrid, Mode=OneWay}" />
+                CommandParameter="{Binding ElementName=UserGrid}" />
         </Grid>
     </Grid>
 </Window>

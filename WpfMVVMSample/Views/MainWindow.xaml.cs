@@ -1,4 +1,5 @@
 ﻿using System.Windows;
+using WpfMVVMSample.ViewModels;
 
 namespace WpfMVVMSample.Views;
 
@@ -7,8 +8,10 @@ namespace WpfMVVMSample.Views;
 /// </summary>
 public sealed partial class MainWindow : Window
 {
-    public MainWindow()
+    public MainWindow(UserViewModel userViewModel)
     {
         InitializeComponent();
+
+        DataContext = userViewModel;
     }
 }

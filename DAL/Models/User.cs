@@ -1,6 +1,8 @@
-﻿namespace DAL.Models;
+﻿using DAL.Interfaces.Models;
 
-public sealed class User
+namespace DAL.Models;
+
+internal sealed class User : IUser
 {
     public int UserId { get; set; }
     public string? FirstName { get; set; }

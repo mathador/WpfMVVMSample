@@ -4,8 +4,13 @@ using WpfMVVMSample.Models;
 
 namespace WpfMVVMSample.ViewModels;
 
-sealed partial class UserViewModel
+public sealed partial class UserViewModel
 {
+    public UserViewModel(Loader loader)
+    {
+        _mLoader = loader;
+    }
+
     public IList<User> Users { get; set; } = default!;
 
     private ICommand mUpdater = new Updater();
@@ -32,15 +37,10 @@ sealed partial class UserViewModel
         set => mClearer = value;
     }
 
-    private ICommand mLoader = new Loader();
+    private ICommand _mLoader;
     public ICommand LoadDataCommand
     {
-        get
-        {
-            if (mLoader == null)
-                mLoader = new Loader();
-            return mLoader;
-        }
-        set => mLoader = value;
+        get => _mLoader;
+        set => _mLoader = value;
     }
 }
