@@ -2,64 +2,64 @@
 
 public sealed class User : ModelBase
 {
-    private int userId;
-    private string firstName = string.Empty;
-    private string lastName = string.Empty;
-    private string city = string.Empty;
-    private string state = string.Empty;
-    private string country = string.Empty;
+    private int _userId;
+    private string _firstName = string.Empty;
+    private string _lastName = string.Empty;
+    private string _city = string.Empty;
+    private string _state = string.Empty;
+    private string _country = string.Empty;
 
     public int UserId
     {
-        get => userId;
+        get => _userId;
         set
         {
-            userId = value;
+            _userId = value;
             OnPropertyChanged();
         }
     }
     public string FirstName
     {
-        get => firstName;
+        get => _firstName;
         set
         {
-            firstName = value;
+            _firstName = value;
             OnPropertyChanged();
         }
     }
     public string LastName
     {
-        get => lastName;
+        get => _lastName;
         set
         {
-            lastName = value;
+            _lastName = value;
             OnPropertyChanged();
         }
     }
     public string City
     {
-        get => city;
+        get => _city;
         set
         {
-            city = value;
+            _city = value;
             OnPropertyChanged();
         }
     }
     public string State
     {
-        get => state;
+        get => _state;
         set
         {
-            state = value;
+            _state = value;
             OnPropertyChanged();
         }
     }
     public string Country
     {
-        get => country;
+        get => _country;
         set
         {
-            country = value;
+            _country = value;
             OnPropertyChanged();
         }
     }

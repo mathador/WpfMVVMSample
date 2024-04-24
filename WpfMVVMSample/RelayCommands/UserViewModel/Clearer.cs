@@ -6,32 +6,29 @@ using WpfMVVMSample.WPFHelpers;
 
 namespace WpfMVVMSample.ViewModels;
 
-partial class UserViewModel
+internal sealed class Clearer : ICommand
 {
-    internal sealed class Clearer : ICommand
+    #region ICommand Members  
+
+    public bool CanExecute(object? parameter)
     {
-        #region ICommand Members  
-
-        public bool CanExecute(object? parameter)
-        {
-            return true;
-        }
-
-        public event EventHandler? CanExecuteChanged;
-
-        public void Execute(object? parameter)
-        {
-            if (parameter is Grid grid)
-            {
-                foreach (var textBox in WpfTools.FindVisualChildren<TextBox>(grid))
-                {
-                    textBox.Clear();
-                }
-                var listView = WpfTools.FindVisualChildren<ListView>(grid).FirstOrDefault();
-                listView?.UnselectAll();
-            }
-        }
-
-        #endregion
+        return true;
     }
+
+    public event EventHandler? CanExecuteChanged;
+
+    public void Execute(object? parameter)
+    {
+        if (parameter is Grid grid)
+        {
+            foreach (var textBox in WpfTools.FindVisualChildren<TextBox>(grid))
+            {
+                textBox.Clear();
+            }
+            var listView = WpfTools.FindVisualChildren<ListView>(grid).FirstOrDefault();
+            listView?.UnselectAll();
+        }
+    }
+
+    #endregion
 }
