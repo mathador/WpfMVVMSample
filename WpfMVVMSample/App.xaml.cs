@@ -1,7 +1,4 @@
-﻿using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
-using System.Windows;
-using WpfMVVMSample.DI;
+﻿using WpfMVVMSample.DI;
 using WpfMVVMSample.Views;
 
 namespace WpfMVVMSample;

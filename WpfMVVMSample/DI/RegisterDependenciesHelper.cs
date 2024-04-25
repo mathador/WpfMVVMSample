@@ -1,5 +1,4 @@
 ﻿using DAL;
-using Microsoft.Extensions.DependencyInjection;
 using WpfMVVMSample.ViewModels;
 using WpfMVVMSample.Views;
 

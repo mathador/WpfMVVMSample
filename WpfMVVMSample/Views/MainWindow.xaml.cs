@@ -1,5 +1,4 @@
-﻿using System.Windows;
-using WpfMVVMSample.ViewModels;
+﻿using WpfMVVMSample.ViewModels;
 
 namespace WpfMVVMSample.Views;
 
