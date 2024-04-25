@@ -2,14 +2,23 @@
 using DAL.Interfaces;
 using DAL.Interfaces.Models;
 using DAL.Models;
+using Microsoft.Extensions.Logging;
 using System.Globalization;
 
 namespace DAL;
 
 internal sealed class UserRepository : IUserRepository
 {
+    private readonly ILogger<UserRepository> _logger;
+
+    public UserRepository(ILogger<UserRepository> logger)
+    {
+        _logger = logger;
+    }
+
     public IList<IUser> GetUsers(uint nombreDeUser = 20)
     {
+        _logger.LogDebug($"Demande d'une liste de {nombreDeUser} utilisateur(s).");
         List<IUser> users = new();
         var faker = new Faker<User>(CultureInfo.CurrentCulture.TwoLetterISOLanguageName)
             .RuleFor(u => u.UserId, f => f.UniqueIndex)

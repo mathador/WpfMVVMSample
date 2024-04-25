@@ -7,10 +7,12 @@ namespace WpfMVVMSample.ViewModels;
 
 public sealed class Loader : ICommand
 {
+    private readonly ILogger<Loader> _logger;
     private readonly IUserRepository _userRepository;
 
-    public Loader(IUserRepository userRepository)
+    public Loader(ILogger<Loader> logger, IUserRepository userRepository)
     {
+        _logger = logger;
         _userRepository = userRepository;
     }
 
@@ -27,7 +29,13 @@ public sealed class Loader : ICommand
     {
         if (parameter is ListView l)
         {
+            _logger.LogDebug($"{nameof(ListView)} Items.Count = {l.Items.Count}");
             l.ItemsSource = _userRepository.GetUsers();
+            _logger.LogDebug($"{nameof(ListView)} Items.Count = {l.Items.Count}");
+        }
+        else
+        {
+            _logger.LogWarning($"Le paramètre n'est pas de type {nameof(ListView)}");
         }
     }
 

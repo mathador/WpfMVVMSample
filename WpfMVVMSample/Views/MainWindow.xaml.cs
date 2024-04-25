@@ -7,8 +7,12 @@ namespace WpfMVVMSample.Views;
 /// </summary>
 public sealed partial class MainWindow : Window
 {
-    public MainWindow(UserViewModel userViewModel)
+    private readonly ILogger<MainWindow> _logger;
+
+    public MainWindow(ILogger<MainWindow> logger, UserViewModel userViewModel)
     {
+        _logger = logger;
+
         InitializeComponent();
 
         DataContext = userViewModel;

@@ -6,8 +6,11 @@ namespace WpfMVVMSample.ViewModels;
 
 public sealed partial class UserViewModel
 {
-    public UserViewModel(Loader loader)
+    private readonly ILogger<UserViewModel> _logger;
+
+    public UserViewModel(ILogger<UserViewModel> logger, Loader loader)
     {
+        _logger = logger;
         _mLoader = loader;
     }
 
