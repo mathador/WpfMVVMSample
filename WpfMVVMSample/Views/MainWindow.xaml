@@ -2,7 +2,6 @@
     x:Class="WpfMVVMSample.Views.MainWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:ViewModel="clr-namespace:WpfMVVMSample.ViewModels"
     Title="MainWindow"
     Height="485"
     Width="525">

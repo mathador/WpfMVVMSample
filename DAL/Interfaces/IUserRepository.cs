@@ -4,5 +4,5 @@ namespace DAL.Interfaces;
 
 public interface IUserRepository
 {
-    IList<IUser> GetUsers();
+    IList<IUser> GetUsers(uint nombreDeUser = 20);
 }

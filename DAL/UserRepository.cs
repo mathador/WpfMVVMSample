@@ -8,9 +8,7 @@ namespace DAL;
 
 internal sealed class UserRepository : IUserRepository
 {
-    private const int USERNUMBER = 100;
-
-    public IList<IUser> GetUsers()
+    public IList<IUser> GetUsers(uint nombreDeUser = 20)
     {
         List<IUser> users = new();
         var faker = new Faker<User>(CultureInfo.CurrentCulture.TwoLetterISOLanguageName)
@@ -21,7 +19,7 @@ internal sealed class UserRepository : IUserRepository
             .RuleFor(u => u.State, f => f.Address.State())
             .RuleFor(u => u.Country, f => f.Address.Country());
 
-        for (var i = 0; i < USERNUMBER; i++)
+        for (var i = 0; i < nombreDeUser; i++)
         {
             users.Add(faker.Generate());
         }
