@@ -24,5 +24,6 @@ internal sealed class UserRepository : IUserRepository
             users.Add(faker.Generate());
         }
         return users;
+        //return (IList<IUser>)faker.Generate((int)nombreDeUser);
     }
 }
