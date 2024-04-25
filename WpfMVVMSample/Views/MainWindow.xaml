@@ -55,6 +55,10 @@
             Grid.Row="0"
             VerticalAlignment="Top"
             Width="439">
+            <Label
+                Content="UserId"
+                HorizontalAlignment="Left"
+                Margin="0,5,0,0" />
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
@@ -62,6 +66,12 @@
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.UserId, ElementName=UserGrid}" />
+            <Label
+                Content="First Name"
+                Height="28"
+                HorizontalAlignment="Left"
+                Margin="0,28,0,0"
+                VerticalAlignment="Top" />
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
@@ -69,6 +79,12 @@
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.FirstName, ElementName=UserGrid}" />
+            <Label
+                Content="Last Name"
+                Height="28"
+                HorizontalAlignment="Left"
+                Margin="0,53,0,0"
+                VerticalAlignment="Top" />
             <TextBox
                 Height="23"
                 HorizontalAlignment="Left"
@@ -77,20 +93,10 @@
                 Width="178"
                 Text="{Binding SelectedItem.LastName, ElementName=UserGrid}" />
             <Label
-                Content="UserId"
-                HorizontalAlignment="Left"
-                Margin="0,5,0,0" />
-            <Label
-                Content="Last Name"
+                Content="City"
                 Height="28"
                 HorizontalAlignment="Left"
-                Margin="0,53,0,0"
-                VerticalAlignment="Top" />
-            <Label
-                Content="First Name"
-                Height="28"
-                HorizontalAlignment="Left"
-                Margin="0,28,0,0"
+                Margin="0,79,0,0"
                 VerticalAlignment="Top" />
             <TextBox
                 Height="23"
@@ -113,10 +119,10 @@
                 Width="178"
                 Text="{Binding SelectedItem.Country, ElementName=UserGrid}" />
             <Label
-                Content="City"
+                Content="State"
                 Height="28"
                 HorizontalAlignment="Left"
-                Margin="0,79,0,0"
+                Margin="0,106,0,0"
                 VerticalAlignment="Top" />
             <TextBox
                 Height="23"
@@ -125,12 +131,6 @@
                 VerticalAlignment="Top"
                 Width="178"
                 Text="{Binding SelectedItem.State, ElementName=UserGrid}" />
-            <Label
-                Content="State"
-                Height="28"
-                HorizontalAlignment="Left"
-                Margin="0,106,0,0"
-                VerticalAlignment="Top" />
             <Button
                 Content="Update"
                 Height="23"
