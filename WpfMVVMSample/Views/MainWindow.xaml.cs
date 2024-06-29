@@ -13,7 +13,9 @@ public sealed partial class MainWindow : Window
     {
         _logger = logger;
 
+        _logger.LogDebug("Before InitializeComponent");
         InitializeComponent();
+        _logger.LogDebug("After InitializeComponent");
 
         DataContext = userViewModel;
     }

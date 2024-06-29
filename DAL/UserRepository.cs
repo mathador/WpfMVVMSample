@@ -18,7 +18,7 @@ internal sealed class UserRepository : IUserRepository
 
     public IList<IUser> GetUsers(uint nombreDeUser = 20)
     {
-        _logger.LogDebug($"Demande d'une liste de {nombreDeUser} utilisateur(s).");
+        _logger.LogDebug("Demande d'une liste de {0} utilisateur(s).", nombreDeUser);
         List<IUser> users = new();
         var faker = new Faker<User>(CultureInfo.CurrentCulture.TwoLetterISOLanguageName)
             .RuleFor(u => u.UserId, f => f.UniqueIndex)

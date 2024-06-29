@@ -29,13 +29,13 @@ public sealed class Loader : ICommand
     {
         if (parameter is ListView l)
         {
-            _logger.LogDebug($"{nameof(ListView)} Items.Count = {l.Items.Count}");
+            _logger.LogDebug("{0} Items.Count = {1}", nameof(ListView), l.Items.Count);
             l.ItemsSource = _userRepository.GetUsers();
-            _logger.LogDebug($"{nameof(ListView)} Items.Count = {l.Items.Count}");
+            _logger.LogDebug("{0} Items.Count = {1}", nameof(ListView), l.Items.Count);
         }
         else
         {
-            _logger.LogWarning($"Le paramètre n'est pas de type {nameof(ListView)}");
+            _logger.LogWarning("Le paramètre n'est pas de type {0}", nameof(ListView));
         }
     }
 

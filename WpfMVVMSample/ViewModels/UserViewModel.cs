@@ -11,7 +11,7 @@ public sealed partial class UserViewModel
     public UserViewModel(ILogger<UserViewModel> logger, Loader loader)
     {
         _logger = logger;
-        _mLoader = loader;
+        LoadDataCommand = loader;
     }
 
     public IList<User> Users { get; set; } = default!;
@@ -39,11 +39,5 @@ public sealed partial class UserViewModel
         }
         set => mClearer = value;
     }
-
-    private ICommand _mLoader;
-    public ICommand LoadDataCommand
-    {
-        get => _mLoader;
-        set => _mLoader = value;
-    }
+    public ICommand LoadDataCommand { get; set; }
 }
