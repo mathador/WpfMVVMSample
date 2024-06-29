@@ -14,13 +14,15 @@ public sealed partial class App : Application
         base.OnStartup(e);
 
         var host = Host.CreateDefaultBuilder()
-        .ConfigureServices((hostContext, services) =>
-        {
-            services
-            .RegisterDependencies();
-        })
-        .Build();
+            .ConfigureServices((hostContext, services) =>
+            {
+                services
+                .RegisterDependencies();
+            })
+            .Build();
 
-        host.Services.GetRequiredService<MainWindow>().Show();
+        host.Services
+            .GetRequiredService<MainWindow>()
+            .Show();
     }
 }
