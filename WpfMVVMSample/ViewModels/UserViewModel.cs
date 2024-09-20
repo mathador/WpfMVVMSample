@@ -4,7 +4,7 @@ using WpfMVVMSample.Models;
 
 namespace WpfMVVMSample.ViewModels;
 
-public sealed partial class UserViewModel
+public sealed class UserViewModel
 {
     private readonly ILogger<UserViewModel> _logger;
 
@@ -19,25 +19,16 @@ public sealed partial class UserViewModel
     private ICommand mUpdater = new Updater();
     public ICommand UpdateCommand
     {
-        get
-        {
-            if (mUpdater == null)
-                mUpdater = new Updater();
-            return mUpdater;
-        }
+        get => mUpdater ??= new Updater();
         set => mUpdater = value;
     }
 
     private ICommand mClearer = new Clearer();
     public ICommand ClearCommand
     {
-        get
-        {
-            if (mClearer == null)
-                mClearer = new Clearer();
-            return mClearer;
-        }
+        get => mClearer ??= new Clearer();
         set => mClearer = value;
     }
+
     public ICommand LoadDataCommand { get; set; }
 }

@@ -14,7 +14,7 @@ public sealed partial class App : Application
         base.OnStartup(e);
 
         var host = Host.CreateDefaultBuilder()
-            .ConfigureServices((hostContext, services) =>
+            .ConfigureServices((_, services) =>
             {
                 services
                 .RegisterDependencies();
