@@ -5,7 +5,9 @@ VisualStudioVersion = 17.5.33502.453
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WpfMVVMSample", "WpfMVVMSample\WpfMVVMSample.csproj", "{93D766CA-5C7B-45A1-824D-48FC7DC8CCAA}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{1458D34F-A1C9-492C-8BC4-D2F9EAE63762}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DAL", "DAL\DAL.csproj", "{1458D34F-A1C9-492C-8BC4-D2F9EAE63762}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfCommons", "WpfCommons\WpfCommons.csproj", "{FCE0453A-BEF1-4019-A43A-4FE1B5C1223F}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{1458D34F-A1C9-492C-8BC4-D2F9EAE63762}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1458D34F-A1C9-492C-8BC4-D2F9EAE63762}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1458D34F-A1C9-492C-8BC4-D2F9EAE63762}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCE0453A-BEF1-4019-A43A-4FE1B5C1223F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCE0453A-BEF1-4019-A43A-4FE1B5C1223F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCE0453A-BEF1-4019-A43A-4FE1B5C1223F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCE0453A-BEF1-4019-A43A-4FE1B5C1223F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

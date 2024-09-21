@@ -2,7 +2,7 @@
 using System.Linq;
 using System.Windows.Controls;
 using System.Windows.Input;
-using WpfMVVMSample.WPFHelpers;
+using WpfCommons;
 
 namespace WpfMVVMSample.ViewModels;
 

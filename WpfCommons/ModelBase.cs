@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel;
 using System.Runtime.CompilerServices;
 
-namespace WpfMVVMSample.Models;
+namespace WpfCommons;
 
 public class ModelBase : INotifyPropertyChanged
 {
