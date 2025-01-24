@@ -83,7 +83,7 @@
             x:Name="txtCity"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding SelectedItem.City, ElementName=UserGrid}" />
+            Text="{Binding SelectedItem.City, ElementName=SelectedUser}" />
         <Label
             Content="Country"
             Grid.Row="1"

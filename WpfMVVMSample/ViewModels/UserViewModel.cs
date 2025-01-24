@@ -1,11 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Windows.Input;
 using WpfMVVMSample.Models;
 
 namespace WpfMVVMSample.ViewModels;
 
-class UserViewModel
+class UserViewModel : INotifyPropertyChanged
 {
     private IList<User> _UsersList;
     private User _SelectedUser;
@@ -34,10 +35,22 @@ class UserViewModel
     public User SelectedUser
     {
         get => _SelectedUser;
-        set => _SelectedUser = value;
+        set
+        {
+            _SelectedUser = value;
+            OnPropertyChanged(nameof(SelectedUser));
+        }
     }
 
     private ICommand mUpdater = new Updater();
+
+    public event PropertyChangedEventHandler PropertyChanged;
+
+    protected void OnPropertyChanged(string propertyName)
+    {
+        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+    }
+
     public ICommand UpdateCommand
     {
         get
