@@ -1,0 +1,44 @@
+﻿<UserControl
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:av="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="av"
+    x:Class="WpfMVVMSample.Views.UserListControl">
+    <Grid>
+        <ListView
+            x:Name="UserGrid"
+            ItemsSource="{Binding Users}"
+            av:ItemsSource="{av:SampleData ItemCount=5}">
+            <ListView.View>
+                <GridView
+                    x:Name="grdTest">
+                    <GridViewColumn
+                        Header="UserId"
+                        DisplayMemberBinding="{Binding UserId}"
+                        Width="50" />
+                    <GridViewColumn
+                        Header="First Name"
+                        DisplayMemberBinding="{Binding FirstName}"
+                        Width="80" />
+                    <GridViewColumn
+                        Header="Last Name"
+                        DisplayMemberBinding="{Binding LastName}"
+                        Width="100" />
+                    <GridViewColumn
+                        Header="City"
+                        DisplayMemberBinding="{Binding City}"
+                        Width="80" />
+                    <GridViewColumn
+                        Header="State"
+                        DisplayMemberBinding="{Binding State}"
+                        Width="80" />
+                    <GridViewColumn
+                        Header="Country"
+                        DisplayMemberBinding="{Binding Country}"
+                        Width="100" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</UserControl>
