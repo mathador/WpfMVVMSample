@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Bogus;
+using System;
 using System.Collections.Generic;
 using System.Windows.Input;
 using WpfMVVMSample.Models;
@@ -11,17 +12,7 @@ class UserViewModel
 
     public UserViewModel()
     {
-        _UsersList = new List<User>
-            {
-                new User{UserId = 1,FirstName="Raj",LastName="Beniwal",City="Delhi",State="DEL",Country="INDIA"},
-                new User{UserId=2,FirstName="Mark",LastName="henry",City="New York", State="NY", Country="USA"},
-                new User{UserId=3,FirstName="Mahesh",LastName="Chand",City="Philadelphia", State="PHL", Country="USA"},
-                new User{UserId=4,FirstName="Vikash",LastName="Nanda",City="Noida", State="UP", Country="INDIA"},
-                new User{UserId=5,FirstName="Harsh",LastName="Kumar",City="Ghaziabad", State="UP", Country="INDIA"},
-                new User{UserId=6,FirstName="Reetesh",LastName="Tomar",City="Mumbai", State="MP", Country="INDIA"},
-                new User{UserId=7,FirstName="Deven",LastName="Verma",City="Palwal", State="HP", Country="INDIA"},
-                new User{UserId=8,FirstName="Ravi",LastName="Taneja",City="Delhi", State="DEL", Country="INDIA"}
-            };
+        _UsersList = GenerateUsers(10); // Générer 10 utilisateurs
     }
 
     public IList<User> Users
@@ -59,5 +50,18 @@ class UserViewModel
         }
 
         #endregion
+    }
+
+    private IList<User> GenerateUsers(int count)
+    {
+        var faker = new Faker<User>()
+            .RuleFor(u => u.UserId, f => f.IndexFaker + 1)
+            .RuleFor(u => u.FirstName, f => f.Name.FirstName())
+            .RuleFor(u => u.LastName, f => f.Name.LastName())
+            .RuleFor(u => u.City, f => f.Address.City())
+            .RuleFor(u => u.State, f => f.Address.StateAbbr())
+            .RuleFor(u => u.Country, f => f.Address.Country());
+
+        return faker.Generate(count);
     }
 }

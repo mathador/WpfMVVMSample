@@ -10,7 +10,7 @@
             Name="txtUserId"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding ElementName=UserGrid,Path=SelectedItem.UserId}" />
+            Text="{Binding SelectedItem.UserId, ElementName=UserGrid}" />
         <TextBox
             Height="23"
             HorizontalAlignment="Left"
@@ -18,7 +18,7 @@
             Name="txtFirstName"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding ElementName=UserGrid,Path=SelectedItem.FirstName}" />
+            Text="{Binding SelectedItem.FirstName, ElementName=UserGrid}" />
         <TextBox
             Height="23"
             HorizontalAlignment="Left"
@@ -26,7 +26,7 @@
             Name="txtLastName"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding ElementName=UserGrid,Path=SelectedItem.LastName}" />
+            Text="{Binding SelectedItem.LastName, ElementName=UserGrid}" />
         <Label
             Content="UserId"
             HorizontalAlignment="Left"
