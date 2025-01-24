@@ -8,6 +8,7 @@ namespace WpfMVVMSample.ViewModels;
 class UserViewModel
 {
     private IList<User> _UsersList;
+    private User _SelectedUser;
 
     public UserViewModel()
     {
@@ -28,6 +29,12 @@ class UserViewModel
     {
         get => _UsersList;
         set => _UsersList = value;
+    }
+
+    public User SelectedUser
+    {
+        get => _SelectedUser;
+        set => _SelectedUser = value;
     }
 
     private ICommand mUpdater = new Updater();
@@ -55,7 +62,7 @@ class UserViewModel
 
         public void Execute(object parameter)
         {
-
+            // Logique de mise à jour
         }
 
         #endregion
