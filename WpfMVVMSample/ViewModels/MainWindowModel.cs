@@ -5,12 +5,12 @@ using WpfMVVMSample.Models;
 
 namespace WpfMVVMSample.ViewModels;
 
-class UserViewModel
+class MainWindowModel
 {
     private IList<User> _UsersList;
     private User? _SelectedUser;
 
-    public UserViewModel()
+    public MainWindowModel()
     {
         _UsersList = new List<User>
             {
