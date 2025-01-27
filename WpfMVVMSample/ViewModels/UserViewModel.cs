@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Windows.Input;
 using WpfMVVMSample.Models;
 
@@ -29,6 +30,12 @@ class UserViewModel
         get => _UsersList;
         set => _UsersList = value;
     }
+
+    public User SelectedUser
+    {
+        get => _UsersList.FirstOrDefault() ?? new User();
+    }
+
 
     private ICommand mUpdater = new Updater();
     public ICommand UpdateCommand
