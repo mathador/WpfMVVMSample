@@ -9,103 +9,95 @@
     d:DesignHeight="225"
     d:DesignWidth="535.759">
     <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition
+                Width="Auto" />
+            <ColumnDefinition
+                Width="*" />
+            <ColumnDefinition
+                Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition
+                Height="Auto" />
+            <RowDefinition
+                Height="Auto" />
+            <RowDefinition
+                Height="Auto" />
+            <RowDefinition
+                Height="Auto" />
+            <RowDefinition
+                Height="Auto" />
+            <RowDefinition
+                Height="Auto" />
+        </Grid.RowDefinitions>
+        <Label
+            Content="UserId"
+            Grid.Row="0"
+            Grid.Column="0" />
         <TextBox
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="80,7,0,0"
+            Grid.Row="0"
+            Grid.Column="1"
             Name="txtUserId"
-            VerticalAlignment="Top"
             Width="178"
             Text="{Binding SelectedUser.UserId}" />
+        <Label
+            Content="First Name"
+            Grid.Row="1"
+            Grid.Column="0" />
         <TextBox
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="80,35,0,0"
+            Grid.Row="1"
+            Grid.Column="1"
             Name="txtFirstName"
-            VerticalAlignment="Top"
             Width="178"
             Text="{Binding SelectedUser.FirstName}" />
+        <Label
+            Content="Last Name"
+            Grid.Row="2"
+            Grid.Column="0" />
         <TextBox
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="80,62,0,0"
+            Grid.Row="2"
+            Grid.Column="1"
             Name="txtLastName"
-            VerticalAlignment="Top"
             Width="178"
             Text="{Binding SelectedUser.LastName}" />
         <Label
-            Content="UserId"
-            HorizontalAlignment="Left"
-            Margin="12,12,0,0"
-            Name="label1" />
-        <Label
-            Content="Last Name"
-            Height="28"
-            HorizontalAlignment="Left"
-            Margin="12,60,0,0"
-            Name="label2"
-            VerticalAlignment="Top" />
-        <Label
-            Content="First Name"
-            Height="28"
-            HorizontalAlignment="Left"
-            Margin="12,35,0,0"
-            Name="label3"
-            VerticalAlignment="Top" />
-        <Button
-            Content="Update"
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="310,40,0,0"
-            Name="btnUpdate"
-            VerticalAlignment="Top"
-            Width="141"
-            Command="{Binding Path=UpdateCommand}" />
-        <TextBox
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="80,143,0,0"
-            x:Name="txtCity"
-            VerticalAlignment="Top"
-            Width="178"
-            Text="{Binding SelectedUser.City}" />
-        <Label
             Content="Country"
-            Height="28"
-            HorizontalAlignment="Left"
-            Margin="12,141,0,0"
-            x:Name="label2_Copy"
-            VerticalAlignment="Top" />
+            Grid.Row="3"
+            Grid.Column="0" />
         <TextBox
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="80,88,0,0"
+            Grid.Row="3"
+            Grid.Column="1"
             x:Name="txtCountry"
-            VerticalAlignment="Top"
             Width="178"
             Text="{Binding SelectedUser.Country}" />
         <Label
-            Content="City"
-            Height="28"
-            HorizontalAlignment="Left"
-            Margin="12,86,0,0"
-            x:Name="label2_Copy1"
-            VerticalAlignment="Top" />
+            Content="State"
+            Grid.Row="4"
+            Grid.Column="0" />
         <TextBox
-            Height="23"
-            HorizontalAlignment="Left"
-            Margin="80,115,0,0"
+            Grid.Row="4"
+            Grid.Column="1"
             x:Name="txtState"
-            VerticalAlignment="Top"
             Width="178"
             Text="{Binding SelectedUser.State}" />
         <Label
-            Content="State"
-            Height="28"
-            HorizontalAlignment="Left"
-            Margin="12,113,0,0"
-            x:Name="label2_Copy2"
-            VerticalAlignment="Top" />
+            Content="City"
+            Grid.Row="5"
+            Grid.Column="0" />
+        <TextBox
+            Grid.Row="5"
+            Grid.Column="1"
+            x:Name="txtCity"
+            Width="178"
+            Text="{Binding SelectedUser.City}" />
+        <Button
+            Content="Update"
+            Grid.Row="6"
+            Grid.Column="2"
+            Name="btnUpdate"
+            Width="141"
+            Command="{Binding Path=UpdateCommand}" />
     </Grid>
 </UserControl>
 
