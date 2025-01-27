@@ -7,12 +7,9 @@ namespace WpfMVVMSample.ViewModels;
 
 class MainWindowModel
 {
-    private IList<User> _UsersList;
-    private User? _SelectedUser;
-
     public MainWindowModel()
     {
-        _UsersList = new List<User>
+        Users = new List<User>
             {
                 new User{UserId = 1,FirstName="Raj",LastName="Beniwal",City="Delhi",State="DEL",Country="INDIA"},
                 new User{UserId=2,FirstName="Mark",LastName="henry",City="New York", State="NY", Country="USA"},
@@ -25,18 +22,9 @@ class MainWindowModel
             };
     }
 
-    public IList<User> Users
-    {
-        get => _UsersList;
-        set => _UsersList = value;
-    }
+    public IList<User> Users { get; set; }
 
-    public User SelectedUser
-    {
-        get => _SelectedUser ?? new User();
-        set => _SelectedUser = value;
-    }
-
+    public User? SelectedUser { get; set; }
 
     private ICommand mUpdater = new Updater();
     public ICommand UpdateCommand
@@ -50,7 +38,7 @@ class MainWindowModel
         set => mUpdater = value;
     }
 
-    private class Updater : ICommand
+    private sealed class Updater : ICommand
     {
         #region ICommand Members  
 

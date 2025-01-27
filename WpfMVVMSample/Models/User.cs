@@ -1,9 +1,8 @@
-﻿using System.ComponentModel;
-using System.Runtime.CompilerServices;
+﻿using WpfMVVMSample.WpfTools;
 
 namespace WpfMVVMSample.Models;
 
-public class User : INotifyPropertyChanged
+public class User : ObservableObject
 {
     private int userId;
     private string firstName = string.Empty;
@@ -66,14 +65,4 @@ public class User : INotifyPropertyChanged
             OnPropertyChanged();
         }
     }
-
-    #region INotifyPropertyChanged Members  
-
-    public event PropertyChangedEventHandler PropertyChanged;
-
-    private void OnPropertyChanged([CallerMemberName] string? propertyName = null)
-    {
-        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
-    }
-    #endregion
 }
