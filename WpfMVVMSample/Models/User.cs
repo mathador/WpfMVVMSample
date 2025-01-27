@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel;
+using System.Runtime.CompilerServices;
 
 namespace WpfMVVMSample.Models;
 
@@ -17,7 +18,7 @@ public class User : INotifyPropertyChanged
         set
         {
             userId = value;
-            OnPropertyChanged("UserId");
+            OnPropertyChanged();
         }
     }
     public string FirstName
@@ -26,7 +27,7 @@ public class User : INotifyPropertyChanged
         set
         {
             firstName = value;
-            OnPropertyChanged("FirstName");
+            OnPropertyChanged();
         }
     }
     public string LastName
@@ -35,7 +36,7 @@ public class User : INotifyPropertyChanged
         set
         {
             lastName = value;
-            OnPropertyChanged("LastName");
+            OnPropertyChanged();
         }
     }
     public string City
@@ -44,7 +45,7 @@ public class User : INotifyPropertyChanged
         set
         {
             city = value;
-            OnPropertyChanged("City");
+            OnPropertyChanged();
         }
     }
     public string State
@@ -53,7 +54,7 @@ public class User : INotifyPropertyChanged
         set
         {
             state = value;
-            OnPropertyChanged("State");
+            OnPropertyChanged();
         }
     }
     public string Country
@@ -62,7 +63,7 @@ public class User : INotifyPropertyChanged
         set
         {
             country = value;
-            OnPropertyChanged("Country");
+            OnPropertyChanged();
         }
     }
 
@@ -70,13 +71,9 @@ public class User : INotifyPropertyChanged
 
     public event PropertyChangedEventHandler PropertyChanged;
 
-    private void OnPropertyChanged(string propertyName)
+    private void OnPropertyChanged([CallerMemberName] string? propertyName = null)
     {
-        if (PropertyChanged != null)
-        {
-            PropertyChanged(this, new PropertyChangedEventArgs(propertyName));
-        }
+        PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
     }
     #endregion
-
 }
