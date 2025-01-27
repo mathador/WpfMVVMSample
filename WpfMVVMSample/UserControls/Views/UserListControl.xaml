@@ -10,7 +10,8 @@
     <Grid>
         <ListView
             Name="UserGrid"
-            ItemsSource="{Binding Users}">
+            ItemsSource="{Binding Users}"
+            SelectedItem="{Binding SelectedUser}">
             <ListView.View>
                 <GridView
                     x:Name="grdTest">

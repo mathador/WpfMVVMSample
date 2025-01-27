@@ -3,6 +3,7 @@
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:local="clr-namespace:WpfMVVMSample.UserControls.Views"
+    xmlns:uc="clr-namespace:WpfMVVMSample.UserControls.Views"
     Title="MainWindow"
     Height="485"
     Width="525">
@@ -15,8 +16,10 @@
                 Height="*" />
         </Grid.RowDefinitions>
         <local:UserFormControl
-            Grid.Row="0" />
+            Grid.Row="0"
+            x:Name="userListControl" />
         <local:UserListControl
-            Grid.Row="1" />
+            Grid.Row="1"
+             />
     </Grid>
 </Window>

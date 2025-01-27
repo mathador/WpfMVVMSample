@@ -16,7 +16,7 @@
             Name="txtUserId"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding ElementName=UserGrid,Path=SelectedUser.UserId}" />
+            Text="{Binding SelectedUser.UserId}" />
         <TextBox
             Height="23"
             HorizontalAlignment="Left"
@@ -24,7 +24,7 @@
             Name="txtFirstName"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding ElementName=UserGrid,Path=SelectedUser.FirstName}" />
+            Text="{Binding SelectedUser.FirstName}" />
         <TextBox
             Height="23"
             HorizontalAlignment="Left"
@@ -32,7 +32,7 @@
             Name="txtLastName"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding ElementName=UserGrid,Path=SelectedUser.LastName}" />
+            Text="{Binding SelectedUser.LastName}" />
         <Label
             Content="UserId"
             HorizontalAlignment="Left"
@@ -68,7 +68,7 @@
             x:Name="txtCity"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding SelectedUser.City, ElementName=UserGrid}" />
+            Text="{Binding SelectedUser.City}" />
         <Label
             Content="Country"
             Height="28"
@@ -83,7 +83,7 @@
             x:Name="txtCountry"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding SelectedUser.Country, ElementName=UserGrid}" />
+            Text="{Binding SelectedUser.Country}" />
         <Label
             Content="City"
             Height="28"
@@ -98,7 +98,7 @@
             x:Name="txtState"
             VerticalAlignment="Top"
             Width="178"
-            Text="{Binding SelectedUser.State, ElementName=UserGrid}" />
+            Text="{Binding SelectedUser.State}" />
         <Label
             Content="State"
             Height="28"

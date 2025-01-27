@@ -1,6 +1,5 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Windows.Input;
 using WpfMVVMSample.Models;
 
@@ -9,6 +8,7 @@ namespace WpfMVVMSample.ViewModels;
 class UserViewModel
 {
     private IList<User> _UsersList;
+    private User? _SelectedUser;
 
     public UserViewModel()
     {
@@ -33,7 +33,8 @@ class UserViewModel
 
     public User SelectedUser
     {
-        get => _UsersList.FirstOrDefault() ?? new User();
+        get => _SelectedUser ?? new User();
+        set => _SelectedUser = value;
     }
 
 
