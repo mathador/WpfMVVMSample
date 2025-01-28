@@ -5,9 +5,9 @@ using WpfMVVMSample.Models;
 
 namespace WpfMVVMSample.ViewModels;
 
-class MainWindowModel
+class MainWindowViewModel
 {
-    public MainWindowModel()
+    public MainWindowViewModel()
     {
         Users = new List<User>
             {
